@@ -1,0 +1,19 @@
+{
+  "agents": {
+    "product_recommendation_agent": {
+      "agent_id": "699ade6c80c401123b1fc4bc",
+      "name": "Product Recommendation Agent",
+      "rag_id": "699ade523dc9e9e528283eea",
+      "model": "gpt-4.1",
+      "provider": "openai",
+      "temperature": 0.5,
+      "has_knowledge_base": true
+    }
+  },
+  "knowledge_bases": {
+    "product_catalog_kb": {
+      "rag_id": "699ade523dc9e9e528283eea",
+      "name": "product_catalog_kb"
+    }
+  }
+}

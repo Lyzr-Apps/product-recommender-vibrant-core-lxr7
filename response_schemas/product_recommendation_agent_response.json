@@ -1,0 +1,38 @@
+{
+  "agent_name": "Product Recommendation Agent",
+  "agent_id": "699ade6c80c401123b1fc4bc",
+  "description": "Converses with customers to understand their needs, searches the product/service knowledge base, and delivers personalized recommendations with explanations, comparisons, and follow-up guidance",
+  "agent_type": "json",
+  "accessor": "result",
+  "auto_generated": true,
+  "response_schema": {
+    "response": "string",
+    "products_mentioned": [
+      {
+        "name": "string",
+        "description": "string",
+        "highlights": [
+          "string"
+        ],
+        "fit_reason": "string"
+      }
+    ],
+    "has_recommendations": "boolean",
+    "follow_up_suggestion": "string"
+  },
+  "example_response": {
+    "response": "The agent's recommendation response in markdown format",
+    "products_mentioned": [
+      {
+        "name": "Product or service name",
+        "description": "Brief product description",
+        "highlights": [
+          "sample string"
+        ],
+        "fit_reason": "Why this product is recommended for the user"
+      }
+    ],
+    "has_recommendations": false,
+    "follow_up_suggestion": "A suggested follow-up question for the user"
+  }
+}
